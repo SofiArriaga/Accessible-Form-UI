@@ -1,0 +1,81 @@
+
+.accessibleFormContainer { 
+    display: flex; /* 2 columnas */
+    justify-content: center;
+    align-items: center;
+    background-color: #ffffff;
+    gap: 40px; /* espacio entre columnas */
+    padding: 40px;
+    width: fit-content;
+    margin: 50px auto; /*poner el contenido en el centro*/
+    border: 2px solid black;
+    border-radius: 15px;
+    font-family: 'Inter', sans-serif;
+}
+.accessibleInput {
+    display: inline-grid; /* filas */
+    row-gap: 10px;
+    
+}
+.accessibleInput input {
+    border-radius: 4px;
+}
+.square-btn {
+  width: 10px;          
+  height: 10px;         
+  padding: 0;           
+  border-radius: 1px;   /* bordes ligeramente redondeados, opcional */
+  border: 1px solid #333;
+  background-color: #f1f4f6;
+  cursor: pointer;
+}
+.passwordButton span{
+    font-size: 12px;
+}
+.passwordButton button:hover{
+    background-color: #cbcfd6;
+}
+.accessibleInput button {
+    border-radius: 4px;
+}
+.submitButton {
+    padding: 10px;
+    cursor: pointer;
+    font-size: 18px;
+    color:#ffffff;
+    background-color: #171819;
+}
+.submitButton:hover {
+    background-color: #545659;
+}
+.secondRow {
+    display: inline-grid; /* filas */
+     justify-items: center; /*centra todos los elementos de la columna*/
+     row-gap: 20px;
+}
+.progress-circle {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: conic-gradient(#333 0% 65%, #828486 65% 100%);
+  display: flex;
+  align-items: center; /*centra el número dentro del círculo*/
+  justify-content: center;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+.list {
+    list-style: none;
+    border: 2px solid black;
+    border-radius: 15px;
+    background-color: #ecf0f6;
+    padding: 20px;
+}
+.list li {
+    margin-bottom: 4px; /*espacio entre filas*/
+}
+.tachado {
+    text-decoration: line-through;
+    color:#8a8e94
+}
